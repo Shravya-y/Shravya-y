@@ -1,6 +1,7 @@
 # Hey there! 👋
 
 I'm **Shravya-y**, a passionate developer exploring web development, databases, and AI/ML technologies.
+Always curious, Always leaning and building something new!
 
 ## 🚀 What I'm into
 
