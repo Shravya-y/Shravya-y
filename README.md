@@ -11,7 +11,7 @@ I'm **Shravya-y**, a passionate developer exploring web development, databases, 
 
 ## 📌 Featured Projects
 
-- **[AI Code Review Tool](https://github.com/Sarvan-12/ai-code-review-tool)** - Intelligent code review automation
+- **[AI Code Review Tool](https://github.com/shravya-y/ai-code-reviewer)** - Intelligent code review automation
 - **[Vendor Portal](https://github.com/Manvithnaik/vendor-portal)** - Vendor management platform
 - **[FSWDI Internship Assignments](https://github.com/Shravya-y/FSWDI-NTERNSHIP-ASSIGNMENT)** - Full-stack web development projects from my internship
 - **[College Placement System](https://github.com/Shravya-y/collage-placement-system)** - MySQL-based placement management system
